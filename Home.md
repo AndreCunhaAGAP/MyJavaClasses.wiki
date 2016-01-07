@@ -9,5 +9,7 @@
 ## Other
 * [List of git commands](Git_Commands)
 
+## Links
+* [Git Documentation](https://git-scm.com/doc)
 ## Authors
 * André Cunha - acunha@agap2.pt
