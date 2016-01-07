@@ -5,3 +5,4 @@
     * _git add --all_ - Add all files in the Untracked to the Staged
     * _git commit -m_ - Add files from Staged to local repository
     * _git push_ - Add files from local repository to remote repository
+    * _git pull_ - Update all local repository, State and Untracked with remote repositories
