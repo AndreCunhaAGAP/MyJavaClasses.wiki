@@ -6,4 +6,4 @@
 * Configure git
 * Creating git repository
 * Sync local and remote repositories
-    *
+    * git init
