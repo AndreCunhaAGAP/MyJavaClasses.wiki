@@ -11,5 +11,6 @@
 
 ## Links
 * [Git Documentation](https://git-scm.com/doc)
+
 ## Authors
 * André Cunha - acunha@agap2.pt
